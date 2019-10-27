@@ -5,5 +5,8 @@ Welcome to the pelmeni wiki!
 [После](https://igorkakgau.github.io/pelmeni/lec23/media-queries-after.html)
 
 ## Лабораторная 24
+[До того](https://igorkakgau.github.io/pelmeni/lec24/responsive-24-0.html)
+[После](https://igorkakgau.github.io/pelmeni/lec24/responsive-24-1.html)
+
 [До того](https://igorkakgau.github.io/pelmeni/lec24/responsive-before.html)
 [После](https://igorkakgau.github.io/pelmeni/lec24/responsive-after.html)
