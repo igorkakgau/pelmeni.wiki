@@ -10,3 +10,7 @@ Welcome to the pelmeni wiki!
 
 [До того](https://igorkakgau.github.io/pelmeni/lec24/responsive-before.html)
 [После](https://igorkakgau.github.io/pelmeni/lec24/responsive-after.html)
+
+## Лабораторная 25
+[Начало](https://igorkakgau.github.io/pelmeni/lec25/index.html)
+ 	
