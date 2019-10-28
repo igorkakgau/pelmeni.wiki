@@ -14,3 +14,6 @@ Welcome to the pelmeni wiki!
 ## Лабораторная 25
 [Начало](https://igorkakgau.github.io/pelmeni/lec25/index.html)
  	
+## Лабораторная 26
+[До того](https://igorkakgau.github.io/pelmeni/lec26/grid-before.html)
+[После](https://igorkakgau.github.io/pelmeni/lec26/grid-after.html)
