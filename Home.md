@@ -20,3 +20,6 @@ Welcome to the pelmeni wiki!
 
 ## Лабораторная 29
 [До того](https://igorkakgau.github.io/pelmeni/lec29/index.html)
+
+## Лабораторная 31
+[После](https://igorkakgau.github.io/pelmeni/lec31/index.html)
