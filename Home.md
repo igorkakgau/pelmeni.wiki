@@ -32,3 +32,7 @@ Welcome to the pelmeni wiki!
 ## Лабораторная 34 
 в папке 34
 [После](https://igorkakgau.github.io/pelmeni/lec34/index.html)
+
+## Лабораторная 35
+в папке 35
+[После](https://igorkakgau.github.io/pelmeni/lec35/index.html)
